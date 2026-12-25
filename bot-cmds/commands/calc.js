@@ -99,7 +99,7 @@ export function formatResult(value) {
 
 export async function onStart({ args, response }) {
   const expression = args.join(' ').trim();
-  if (!expression) return response.reply('⚠️ Usage: .calc <expression>\nExample: .calc (2+3)*7 - sqrt(16)');
+  if (!expression) return response.reply('⚠️ Usage:.calc <expression>\nExample: .calc (2+3)*7 - sqrt(16)');
 
   try {
     const result = evaluate(expression);
