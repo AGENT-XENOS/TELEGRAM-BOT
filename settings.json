@@ -2,24 +2,25 @@
   "bots": {
     "tokenEnv": "TELEGRAM_BOT_TOKEN",
     "tokens": [
-      "8874414285:AAFtIFQHNzySQckyNZHyvGgcU4647QlAudA"
+      "9108272294:AAGgOvJNfc3z9YifbxiDLRkbSFq6llt_sUs"
     ]
   },
   "devMode": true,
-  "dashboardPass": "M@ybes1f4t",
+  "dashboardPass": "s1f4t",
   "devOnly": false,
   "timeZone": "Asia/Dhaka",
   "secret": "h4x_s1fu",
   "prefix": ".",
   "noPrefix": "adminOnly",
-  "developer": "FX_SIF4T",
+  "developer": "FIRE_X_SIFAT",
   "devID": [
     "8438269386",
     "8524008962"
   ],
   "devUsername": [
-    "FX_SIFAT",
-    "maybesifat69"
+    "FIRE_X_SIFAT",
+    "maybesifat69",
+    "FX_SIFAT"
   ],
   "admin": {
     "uid": [
